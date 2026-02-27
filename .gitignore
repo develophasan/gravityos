@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+out/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Electron
+release/
+*.dmg
+*.AppImage
+*.deb
+*.rpm
+*.exe
+*.snap
+
+# Logs
+*.log
+npm-debug.log*

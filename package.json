@@ -1,0 +1,29 @@
+{
+  "name": "gravity-os",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Web-based Operating System built on Linux + Node.js + Chromium",
+  "main": "out/main/main.js",
+  "workspaces": [
+    "shared",
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "clean": "rimraf out backend/dist frontend/dist"
+  },
+  "devDependencies": {
+    "@electron-toolkit/utils": "^4.0.0",
+    "@types/node": "^22.0.0",
+    "concurrently": "^9.1.0",
+    "cross-env": "^10.1.0",
+    "electron": "^33.4.11",
+    "electron-vite": "^5.0.0",
+    "node-pty": "^1.1.0",
+    "typescript": "^5.6.0",
+    "wait-on": "^8.0.0"
+  }
+}

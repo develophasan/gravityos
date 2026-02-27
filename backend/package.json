@@ -1,0 +1,16 @@
+{
+    "name": "gravity-os-backend",
+    "version": "0.1.0",
+    "private": true,
+    "main": "dist/main.js",
+    "scripts": {
+        "build": "tsup",
+        "dev": "tsup --watch"
+    },
+    "devDependencies": {
+        "tsup": "^8.3.0"
+    },
+    "dependencies": {
+        "node-pty": "^1.1.0"
+    }
+}
